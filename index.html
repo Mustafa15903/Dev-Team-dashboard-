@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dev Team Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>💻 Dev Team</h2>
+    <button onclick="navigate('Dashboard')">🏠 Dashboard</button>
+    <button onclick="navigate('Projects')">📂 Projects</button>
+    <button onclick="navigate('Tasks')">📝 Tasks</button>
+    <button onclick="navigate('Team')">👥 Team</button>
+    <button onclick="navigate('Settings')">⚙️ Settings</button>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+    <header>
+      <h1 id="pageTitle">Dashboard</h1>
+      <div class="user">
+        <span id="username">Admin</span>
+        <div class="avatar" id="userAvatar"></div>
+        <button onclick="showNotification()">🔔</button>
+      </div>
+    </header>
+
+    <main class="content" id="mainContent">
+      <!-- المحتوى ديناميكي عبر JS -->
+    </main>
+
+    <footer>
+      💻 Dev Team | About | Contact | Help
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

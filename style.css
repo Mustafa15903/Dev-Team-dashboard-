@@ -1,0 +1,119 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+
+body {
+  display: flex;
+  height: 100vh;
+  background: #ffffff;
+  color: #000000;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #ffffff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #000;
+}
+.sidebar h2 { margin-bottom: 30px; }
+.sidebar button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #000;
+  background: #fff;
+  cursor: pointer;
+}
+.sidebar button:hover { background: #f0f0f0; }
+
+/* Main area */
+.main { flex: 1; display: flex; flex-direction: column; }
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #000;
+}
+header .user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header .user .avatar {
+  width: 40px; height: 40px;
+  border: 1px solid #000;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+}
+
+/* Content */
+main.content { padding: 20px; flex: 1; overflow-y: auto; }
+
+/* Cards */
+section.card {
+  background: #ffffff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #000;
+  border-radius: 0; /* حاد */
+  position: relative;
+  cursor: pointer;
+}
+
+.cards-grid { display: flex; gap: 15px; margin-bottom: 20px; flex-wrap: wrap; }
+.cards-grid .card { flex: 1; min-width: 200px; text-align: center; }
+.cards-grid .card:hover { background: #f0f0f0; }
+
+/* Progress Bar */
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #f0f0f0;
+  border: 1px solid #000;
+  margin-top: 10px;
+}
+.progress-fill {
+  height: 100%;
+  background: #000;
+  width: 0%;
+}
+
+/* Bottom Section */
+.bottom-section { display: flex; gap: 20px; flex-wrap: wrap; }
+.graph { flex: 1; border: 1px solid #000; border-radius: 0; min-width: 300px; }
+.cta-buttons { display: flex; flex-direction: column; gap: 10px; }
+.cta-buttons button {
+  padding: 10px;
+  border: 1px solid #000;
+  background: #fff;
+  cursor: pointer;
+}
+.cta-buttons button:hover { background: #f0f0f0; }
+
+/* Footer */
+footer { padding: 10px; text-align: center; border-top: 1px solid #000; background: #ffffff; }
+
+/* Inputs for settings */
+input[type=text], input[type=file], select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #000;
+  border-radius: 0;
+}
+button.remove-btn {
+  background: #ff4d4d;
+  border: 1px solid #000;
+  color: #fff;
+}
+button.remove-btn:hover { background: #ff1a1a; }
